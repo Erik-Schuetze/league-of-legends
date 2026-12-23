@@ -416,7 +416,7 @@ needs with `command`, so a new subcommand never needs a new image.
 | Tag on a `v*` git tag | `v<semver>` and `sha-<7-char-short-sha>` |
 | Tag on the tip of the default branch | `latest` |
 | Platforms | `linux/amd64` only; the cluster is amd64 |
-| Base stages | `golang:1.27-alpine` for build, `debian:12-slim` for the DuckDB CLI, `gcr.io/distroless/cc-debian12:nonroot` for runtime |
+| Base stages | `golang:1.27.5-alpine` for build, `debian:12-slim` for the DuckDB CLI, `gcr.io/distroless/cc-debian12:nonroot` for runtime |
 | Pinning | all three stages pinned by digest with a readable tag in front |
 
 Labels written onto the published image:
