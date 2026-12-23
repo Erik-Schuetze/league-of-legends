@@ -320,7 +320,7 @@ func FindDuckDBBin(configured string) (string, error) {
 		if err != nil {
 			return "", fmt.Errorf("resolve duckdb binary %q: %w", candidate, err)
 		}
-		info, err := os.Stat(abs)
+		info, err := os.Stat(abs) //nolint:gosec // G703: operator-configured binary path, not untrusted input
 		if err != nil {
 			return "", fmt.Errorf("configured duckdb binary %q: %w", candidate, err)
 		}
